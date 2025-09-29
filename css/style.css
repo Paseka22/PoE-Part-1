@@ -1,0 +1,130 @@
+/* Reset for consistent styling across browsers */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff8fa; /* Soft pastel pink background */
+  padding: 20px;
+}
+
+/* Header & logo */
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: #b76e79;
+  margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+  background: #f8f8f8;
+  padding: 15px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+nav a {
+  margin: 0 15px;
+  font-weight: bold;
+  color: #b76e79;
+  text-decoration: none;
+}
+nav a:hover {
+  color: #d4af37;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+header img {
+  max-width: 150px;
+  margin-bottom: 15px;
+}
+
+/* Main Layout */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.card, .service {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover, .service:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+input, textarea, button {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background-color: #b76e79;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+}
+button:hover {
+  background-color: #d4af37;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 20px;
+  text-align: center;
+  background-color: #f8f8f8;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+  }
+  nav a {
+    margin: 8px 0;
+  }
+}
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+    padding: 10px;
+  }
+  nav a {
+    display: block;
+    margin: 5px 0;
+  }
+}
+
+/* Responsive Images */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
