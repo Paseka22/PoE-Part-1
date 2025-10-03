@@ -1,91 +1,63 @@
- # Gaze by Ruby Website
+Gaze by Ruby Website: A Luxurious Lash Experience
 
-## Student Information
-- Name: Manganyi Paseka Ruby  
-- Student Number: 10456588  
-- Module: WEDE5020 (Web Development: Introduction)  
-- *Assignment:* PoE (Part 1 & Part 2)  
+Name : Manganyi Paseka Ruby
+Student number: 10456588
+Module: Wede Poe Part 2
 
----
+Hey there! I'm Manganyi Paseka Ruby, and I'm thrilled to introduce you to Gaze by Ruby, a small beauty business that's all about delivering high-end eyelash extensions. Our website is designed to showcase our brand's personality, provide essential information about our services, and make it easy for you to get in touch.
 
-## Project Overview
-The Gaze by Ruby website is designed as a *small business website* for a beauty brand specializing in luxury eyelashes. Its purpose is to:  
-- Showcase the brand and its story.  
-- Provide company information.  
-- Display services and eyelash styles with visuals.  
-- Allow customers to make enquiries through a contact form.  
-- Build an online presence and increase awareness of the brand.  
+Project Overview
 
-This project is being developed in *phases* (PoE Part 1, Part 2, Part 3). Part 1 focused on basic HTML structure, while Part 2 implements *styling, responsive design, and images*.  
+Gaze by Ruby is more than just a beauty business – it's a haven where you can unwind and let our experts work their magic. Our website is the perfect reflection of our brand's luxurious vibe, with stunning visuals and clear navigation.
 
----
+Website Goals and Objectives
 
-## Website Goals and Objectives
-- Create a *functional and user-friendly website*.  
-- Provide *clear and visually appealing* information about the brand.  
-- Integrate enquiry and contact forms for *customer engagement*.  
-- Implement *responsive design* for both desktop and mobile users.  
-- Develop consistent branding through typography, colour scheme, and logo.  
+- Create a stunning online presence: We want our website to be an extension of our brand's personality, showcasing our services and style.
+- Build connections: We're all about fostering relationships with our customers, and our website is designed to make it easy for you to reach out and book an appointment.
+- Showcase our expertise: We're passionate about what we do, and we want our website to reflect our dedication to delivering exceptional lash services.
 
----
+Key Features and Functionality
 
-## Key Features and Functionality
-- *Homepage (index.html):* Hero section with introduction and navigation.  
-- *About Page (about.html):* Company background, mission, and vision.  
-- *Services Page (services.html):* Details of products and services.  
-- *Enquiry Page (enquiry.html):* Enquiry form for customer requests.  
-- *Contact Page (contact.html):* Contact details, business location(s), and form.  
+- Homepage: Get a glimpse of what we're about, with beautiful visuals and easy navigation.
+- About Page: Learn more about our story, mission, and values.
+- Services Page: Browse our range of lash styles and services, complete with gorgeous images.
+- Enquiry Page: Have questions or want to book an appointment? We're just a form away!
+- Contact Page: Find us on Google Maps, get our contact details, and stay connected.
 
----
+Sitemap
 
-## Sitemap
-- index.html  
-- about.html  
-- services.html  
-- enquiry.html  
-- contact.html  
-- /images (logo + lash images)  
-- /css/style.css (external stylesheet for Part 2)  
+- index.html
+- about.html
+- services.html
+- enquiry.html
+- contact.html
+- images/ (logo, lash images, responsive screenshots)
+- css/ (styles.css)
 
----
+Changelog
 
-## Changelog
-- *20 September 2025:* Added and integrated the brand logo into the website.  
-- *23 September 2025:* Fixed and updated services.html after functionality issues.  
-- *25 September 2025:* Initial setup of HTML structure and base content.  
-- *26 September 2025:* Added enquiry and contact forms.  
-- *29 September 2025:* Added eyelash product images (lash1.png – lash5.png). Improved navigation.  
-- *01 October 2025:* Created external CSS stylesheet (style.css) and linked to all HTML files. Began implementing colour scheme, typography, and layout.  
-- *02 October 2025:* Added responsive design features (media queries for mobile, tablet, desktop).  
+- 20 September 2025: Added our gorgeous logo!
+- 23 September 2025: Fixed and updated the services page layout.
+- 25 September 2025: Initial setup of HTML structure and content.
+- 26 September 2025: Added enquiry and contact forms.
+- 29 September 2025: Added stunning product images (5 lash styles).
+- 03 October 2025: Added responsive design screenshots for desktop, tablet, and mobile views.
 
----
+Responsive Design Screenshots
 
-## Feedback Integration
-Based on Part 1 feedback (50%):  
-- Improved consistency of navigation links across all pages.  
-- Added logo and brand colours for stronger visual identity.  
-- Fixed broken services.html.  
-- Added product images for better content integration.  
-- Began using comments in HTML and CSS for clarity.  
-- README expanded to include changelog and references.  
+- Desktop View: !images/desktop-view.png
+- Tablet View: !images/tablet-view.png
+- Mobile View: !images/mobile-view.png
 
----
+Feedback Corrections Applied
 
-## References  
-Mozilla Developer Network (MDN). (2025) HTML: HyperText Markup Language. Available at: https://developer.mozilla.org/en-US/docs/Web/HTML (Accessed: 25 September 2025).  
+- Added images: We've got the visuals to match our luxurious vibe!
+- Logo and branding: Our brand's personality shines through.
+- Updated README.md: Harvard Anglia referencing and all!
+- Responsive design: Our website looks great on any device.
 
-Mozilla Developer Network (MDN). (2025) CSS: Cascading Style Sheets. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS (Accessed: 25 September 2025).  
+References
 
-W3Schools. (2025) CSS Reference. Available at: https://www.w3schools.com/cssref/ (Accessed: 25 September 2025).  
-
-Classic Lashes | Lash Inspo | LashBase (2025) Eyelash design inspiration. [online image]. Available at: https://pin.it/6RPPPFWrF (Accessed: 29 September 2025).  
-
-TheLashEffectNYC (2025) Luxury lash extensions. [online image]. Available at: https://pin.it/6RPPPFWrF (Accessed: 29 September 2025).  
-
-Pinterest (2025) Eyelash close-up (no author). [online image]. Available at: https://pin.it/404PJAYjf (Accessed: 29 September 2025).  
-
-Pinterest (2025) Lash extension set. [online image]. Available at: https://pin.it/2T18I6DIu (Accessed: 29 September 2025).  
-
-Pinterest (2025) Natural eyelash inspiration. [online image]. Available at: https://pin.it/7p9sH3zk4 (Accessed: 29 September 2025).  
-
-OpenAI (2025) Logo design for Gaze by Ruby. [AI-generated image]. Generated using ChatGPT image tool. (Accessed: 20 September 2025).
+- Mozilla Developer Network (MDN). (2025) HTML: HyperText Markup Language. Available at: https://developer.mozilla.org/en-US/docs/Web/HTML (Accessed: 25 September 2025).
+- Mozilla Developer Network (MDN). (2025) CSS: Cascading Style Sheets. Available at: https://developer.mozilla.org/en-US/docs/Web/CSS (Accessed: 25 September 2025).
+- W3Schools. (2025) CSS Reference. Available at: https://www.w3schools.com/cssref/ (Accessed: 25 September 2025).
